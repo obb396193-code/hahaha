@@ -1,0 +1,6 @@
+interface:
+  display_name: 微信公众号手绘架构图生成器
+  short_description: 将文章主题和模块结构整理成干净的白板手绘系统图提示词。
+  icon: image
+  color: blue
+
